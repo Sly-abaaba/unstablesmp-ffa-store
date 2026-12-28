@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>UNSTABLESMP FFA STORE</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#090909;color:#fff;font-family:Arial,sans-serif}
+header{padding:22px 7%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #292929}
+.logo{font-size:19px;font-weight:900}
+.logo span{color:#ff8b19}
+button,a{cursor:pointer}
+.lang{background:#191919;color:white;border:1px solid #444;padding:10px 15px;border-radius:8px}
+.hero{text-align:center;padding:100px 20px 80px}
+.hero h1{font-size:clamp(38px,7vw,75px);font-weight:1000}
+.orange{background:linear-gradient(90deg,#ffc04b,#ff5b0b);color:transparent;background-clip:text}
+.hero p{color:#aaa;margin:22px auto;max-width:550px;line-height:1.7}
+.mainbtn{display:inline-block;background:linear-gradient(90deg,#ffc04b,#ff650e);padding:15px 27px;border-radius:10px;color:#111;font-weight:bold;text-decoration:none;margin-top:15px}
+section{padding:55px 7%}
+h2{text-align:center;font-size:34px;margin-bottom:35px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:#141414;border:1px solid #303030;border-radius:15px;padding:27px;text-align:center;transition:.2s}
+.card:hover{border-color:#ff8b19;transform:translateY(-5px)}
+.card h3{font-size:24px;color:#ffb33d;margin:15px}
+.card p{color:#aaa;line-height:1.6;min-height:55px}
+.price{font-size:23px;font-weight:bold;margin:22px;color:#ffb33d}
+.buy{width:100%;padding:13px;background:linear-gradient(90deg,#ffc04b,#ff650e);border:0;border-radius:8px;font-weight:bold;color:#111}
+.buy:disabled{opacity:.55;cursor:not-allowed}
+.server{text-align:center;color:#aaa;margin-top:35px}
+footer{text-align:center;padding:30px;color:#777;border-top:1px solid #292929;font-size:13px}
+@media(max-width:700px){.cards{grid-template-columns:1fr}.hero{padding-top:75px}header{padding:18px 5%}.logo{font-size:15px}}
+</style>
+</head>
+<body>
+<header>
+<div class="logo"><span>UNSTABLESMP</span> FFA STORE</div>
+<button class="lang" onclick="changeLang()">EN</button>
+</header>
+
+<div class="hero">
+<h1>UNSTABLESMP<br><span class="orange">FFA STORE</span></h1>
+<p id="description">Официальный магазин UNSTABLESMP FFA. Выбирай привилегию, поддерживай сервер и стань легендой арены!</p>
+<a href="#store" class="mainbtn" id="open">ОТКРЫТЬ МАГАЗИН</a>
+<div class="server">Minecraft Server: IP скоро появится</div>
+</div>
+
+<section id="store">
+<h2 id="title">ДОНАТ-ПРИВИЛЕГИИ</h2>
+<div class="cards">
+<div class="card">
+<h3>PREMIUM</h3>
+<p id="p1">Привилегия PREMIUM на нашем сервере.</p>
+<div class="price">Цена скоро</div>
+<button class="buy" disabled>СКОРО</button>
+</div>
+<div class="card">
+<h3>ELITE</h3>
+<p id="p2">Привилегия ELITE на нашем сервере.</p>
+<div class="price">Цена скоро</div>
+<button class="buy" disabled>СКОРО</button>
+</div>
+<div class="card">
+<h3>LEGEND</h3>
+<p id="p3">Привилегия LEGEND на нашем сервере.</p>
+<div class="price">Цена скоро</div>
+<button class="buy" disabled>СКОРО</button>
+</div>
+</div>
+</section>
+
+<footer>© 2026 UNSTABLESMP FFA STORE</footer>
+
+<script>
+let english=false;
+function changeLang(){
+english=!english;
+document.querySelector(".lang").textContent=english?"RU":"EN";
+document.getElementById("description").textContent=english?
+"Official UNSTABLESMP FFA store. Choose your rank, support the server and become a legend!":
+"Официальный магазин UNSTABLESMP FFA. Выбирай привилегию, поддерживай сервер и стань легендой арены!";
+document.getElementById("open").textContent=english?"OPEN STORE":"ОТКРЫТЬ МАГАЗИН";
+document.getElementById("title").textContent=english?"DONATION RANKS":"ДОНАТ-ПРИВИЛЕГИИ";
+document.getElementById("p1").textContent=english?"PREMIUM rank on our server.":"Привилегия PREMIUM на нашем сервере.";
+document.getElementById("p2").textContent=english?"ELITE rank on our server.":"Привилегия ELITE на нашем сервере.";
+document.getElementById("p3").textContent=english?"LEGEND rank on our server.":"Привилегия LEGEND на нашем сервере.";
+}
+</script>
+</body>
+</html>
